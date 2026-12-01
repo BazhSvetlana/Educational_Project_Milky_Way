@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ChartOfAccountsPredefinedItems" version="2.21">
+	<Item id="51333f27-76c6-41e0-872f-17a9de55f71b">
+		<Name>Товары</Name>
+		<Code>41</Code>
+		<Description>Товары</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>41</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">true</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Номенклатура">
+				<Turnover>false</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный">true</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Валютный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Склады">
+				<Turnover>false</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный">true</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Валютный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="f01939b1-ede1-4526-9734-b6ce2cc4e49e">
+		<Name>РасходыНаПродажу</Name>
+		<Code>44</Code>
+		<Description>Расходы на продажу</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>44</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes/>
+	</Item>
+	<Item id="3de5f20e-651b-4706-bb8b-b081731cdcc9">
+		<Name>РасчетныеСчета</Name>
+		<Code>51</Code>
+		<Description>Расчетные счета</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>51</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes/>
+	</Item>
+	<Item id="4c763305-97c8-4b23-afde-9eab8811dbcb">
+		<Name>РасчетыСПоставщиками</Name>
+		<Code>60</Code>
+		<Description>Расчеты с поставщиками</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>60</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">true</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты">
+				<Turnover>false</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Валютный">true</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Договоры">
+				<Turnover>false</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Валютный">true</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="07cddd24-260f-4387-932f-00522ffd6600">
+		<Name>РасчетыСПокупателями</Name>
+		<Code>62</Code>
+		<Description>Расчеты с покупателями</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>62</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">true</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты">
+				<Turnover>false</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Валютный">true</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Договоры">
+				<Turnover>false</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Валютный">true</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="4ed4a2d8-4415-4ab2-83b3-539954d756e9">
+		<Name>УставнойКапитал</Name>
+		<Code>80</Code>
+		<Description>Уставной капитал</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>80</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">true</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Учредители">
+				<Turnover>false</Turnover>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Валютный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="adebcdb9-a6dd-4abc-9bca-cfa1933d88e6">
+		<Name>Продажи</Name>
+		<Code>90</Code>
+		<Description>Продажи</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>90</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes/>
+		<ChildItems>
+			<Item id="a01e0b9d-899c-4bee-8a27-fdddf7ab1eb7">
+				<Name>Выручка</Name>
+				<Code>90.01</Code>
+				<Description>Выручка</Description>
+				<AccountType>Passive</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>90.01</Order>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="df6646ec-16bf-4e82-b107-0ce98ffdcea1">
+				<Name>Себестоимость</Name>
+				<Code>90.02</Code>
+				<Description>Себестоимость</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>90.02</Order>
+				<AccountingFlags>
+					<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+					<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+				</AccountingFlags>
+				<ExtDimensionTypes/>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="b1c4c558-55ba-4b3d-b28c-b87ea84a7531">
+		<Name>ПрибыльИУбытки</Name>
+		<Code>99</Code>
+		<Description>Прибыль и убытки</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>99</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Количественный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Валютный">false</Flag>
+			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes/>
+	</Item>
+</PredefinedData>

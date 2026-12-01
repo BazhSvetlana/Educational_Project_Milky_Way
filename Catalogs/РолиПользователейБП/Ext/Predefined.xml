@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.21">
+	<Item id="5d58fb20-9896-4b6d-a6a1-e7eab4dd9431">
+		<Name>Бухгалтер</Name>
+		<Code>000000001</Code>
+		<Description>Бухгалтер</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="ce4e890a-7801-4ebc-a3ed-28b273626e53">
+		<Name>Расчетчик</Name>
+		<Code>000000002</Code>
+		<Description>Расчетчик</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="ebe9f60d-e38f-4cae-b75b-9b7a00ac43d5">
+		<Name>Руководитель</Name>
+		<Code>000000003</Code>
+		<Description>Руководитель</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

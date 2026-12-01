@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CalculationTypePredefinedItems" version="2.21">
+	<Item id="8397d8ff-9bdb-4497-babc-3f45c4ff51dc">
+		<Name>Невыход</Name>
+		<Code>003</Code>
+		<Description>Невыход</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+	</Item>
+	<Item id="d09a51d4-3547-417d-b29d-5b56d339a7b6">
+		<Name>Оклад</Name>
+		<Code>001</Code>
+		<Description>Оклад </Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+		<Displaced>
+			<CalculationType>ChartOfCalculationTypes.Начисления.Невыход</CalculationType>
+		</Displaced>
+	</Item>
+	<Item id="97b658c4-a8c2-46da-860f-8844e2d2a73f">
+		<Name>Премия</Name>
+		<Code>002</Code>
+		<Description>Премия</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+		<Base>
+			<CalculationType>ChartOfCalculationTypes.Начисления.Оклад</CalculationType>
+		</Base>
+		<Leading>
+			<CalculationType>ChartOfCalculationTypes.Начисления.Оклад</CalculationType>
+		</Leading>
+	</Item>
+	<Item id="e172018e-9457-4687-b732-c10c9e37c047">
+		<Name>ПремияФиксированная</Name>
+		<Code>004</Code>
+		<Description>ПремияФиксированная</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+	</Item>
+</PredefinedData>

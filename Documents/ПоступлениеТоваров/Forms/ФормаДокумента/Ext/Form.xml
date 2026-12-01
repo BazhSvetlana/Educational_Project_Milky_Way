@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="127">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="128"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="5">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="7"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="129">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="130"/>
+			<ChildItems>
+				<InputField name="Контрагент" id="9">
+					<DataPath>Объект.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="11"/>
+				</InputField>
+				<InputField name="Договор" id="13">
+					<DataPath>Объект.Договор</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДоговорКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="15"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="СуммаДокумента" id="102">
+			<DataPath>Объект.СуммаДокумента</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="103"/>
+			<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="104"/>
+			<Events>
+				<Event name="OnChange">ТабНоменклатураЦенаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Склад" id="21">
+			<DataPath>Объект.Склад</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СкладКонтекстноеМеню" id="22"/>
+			<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="23"/>
+		</InputField>
+		<Table name="ТабНоменклатура" id="25">
+			<Representation>List</Representation>
+			<Footer>true</Footer>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ТабНоменклатура</DataPath>
+			<ShowCommandBar>auto</ShowCommandBar>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТабНоменклатураКонтекстноеМеню" id="26"/>
+			<AutoCommandBar name="ТабНоменклатураКоманднаяПанель" id="27"/>
+			<ExtendedTooltip name="ТабНоменклатураРасширеннаяПодсказка" id="28"/>
+			<SearchStringAddition name="ТабНоменклатураСтрокаПоиска" id="29">
+				<AdditionSource>
+					<Item>ТабНоменклатура</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабНоменклатураСтрокаПоискаКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ТабНоменклатураСтрокаПоискаРасширеннаяПодсказка" id="31"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТабНоменклатураСостояниеПросмотра" id="32">
+				<AdditionSource>
+					<Item>ТабНоменклатура</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабНоменклатураСостояниеПросмотраКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ТабНоменклатураСостояниеПросмотраРасширеннаяПодсказка" id="34"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТабНоменклатураУправлениеПоиском" id="35">
+				<AdditionSource>
+					<Item>ТабНоменклатура</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабНоменклатураУправлениеПоискомКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="ТабНоменклатураУправлениеПоискомРасширеннаяПодсказка" id="37"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ТабНоменклатураНомерСтроки" id="46">
+					<DataPath>Объект.ТабНоменклатура.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТабНоменклатураНомерСтрокиКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ТабНоменклатураНомерСтрокиРасширеннаяПодсказка" id="48"/>
+				</LabelField>
+				<InputField name="ТабНоменклатураВидНоменклатура" id="123">
+					<DataPath>Объект.ТабНоменклатура.ВидНоменклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТабНоменклатураВидНоменклатураКонтекстноеМеню" id="124"/>
+					<ExtendedTooltip name="ТабНоменклатураВидНоменклатураРасширеннаяПодсказка" id="125"/>
+				</InputField>
+				<InputField name="ТабНоменклатураНоменклатура" id="50">
+					<DataPath>Объект.ТабНоменклатура.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТабНоменклатураНоменклатураКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ТабНоменклатураНоменклатураРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ТабНоменклатураЕдИзм" id="54">
+					<DataPath>Объект.ТабНоменклатура.ЕдИзм</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТабНоменклатураЕдИзмКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="ТабНоменклатураЕдИзмРасширеннаяПодсказка" id="56"/>
+				</InputField>
+				<InputField name="ТабНоменклатураКоличество" id="58">
+					<DataPath>Объект.ТабНоменклатура.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТабНоменклатураКоличествоКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="ТабНоменклатураКоличествоРасширеннаяПодсказка" id="60"/>
+					<Events>
+						<Event name="OnChange">ТабНоменклатураКоличествоПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТабНоменклатураВариантНоменклатуры" id="203">
+					<DataPath>Объект.ТабНоменклатура.ВариантНоменклатуры</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТабНоменклатураВариантНоменклатурыКонтекстноеМеню" id="204"/>
+					<ExtendedTooltip name="ТабНоменклатураВариантНоменклатурыРасширеннаяПодсказка" id="205"/>
+				</InputField>
+				<InputField name="ТабНоменклатураЦена" id="62">
+					<DataPath>Объект.ТабНоменклатура.Цена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТабНоменклатураЦенаКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ТабНоменклатураЦенаРасширеннаяПодсказка" id="64"/>
+					<Events>
+						<Event name="OnChange">ТабНоменклатураЦенаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТабНоменклатураСумма" id="66">
+					<DataPath>Объект.ТабНоменклатура.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Объект.ТабНоменклатура.TotalСумма</FooterDataPath>
+					<FooterText>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Итого</v8:content>
+						</v8:item>
+					</FooterText>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТабНоменклатураСуммаКонтекстноеМеню" id="67"/>
+					<ExtendedTooltip name="ТабНоменклатураСуммаРасширеннаяПодсказка" id="68"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="17">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="18"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="19"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПоступлениеТоваров</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccumulationRegister.ОстаткиНоменклатуры.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>AccumulationRegister.СтоимостьНоменклатуры.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>AccountingRegister.Управленческий.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>
